@@ -9,7 +9,7 @@ def calculate_average(numbers):
 
 
 def is_adult(age):
-    return age > 18
+    return age >= 18
 
 
 def calculate_discount(price, discount):
